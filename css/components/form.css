@@ -1,0 +1,48 @@
+.form-blocks {
+  max-width: 540px;
+}
+
+.field-row {
+  display: flex;
+  gap: 12px;
+  margin-bottom: 12px;
+}
+
+.field-row .field-block {
+  flex: 1;
+  margin-bottom: 0;
+}
+
+.field-block {
+  display: block;
+  width: 100%;
+  padding: 14px 16px;
+  margin-bottom: 12px;
+  background: #1a1a1a;
+  border: none;
+  border-left: 3px solid #d42029;
+  color: #fff;
+  font-family: 'Archivo', sans-serif;
+  font-size: 14px;
+  box-sizing: border-box;
+}
+
+.field-block:focus {
+  outline: none;
+  background: #1f1f1f;
+}
+
+select.field-block {
+  cursor: pointer;
+}
+
+@media (max-width: 480px) {
+  .field-row {
+    flex-direction: column;
+    gap: 0;
+  }
+
+  .field-row .field-block {
+    margin-bottom: 12px;
+  }
+}

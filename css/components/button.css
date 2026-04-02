@@ -1,0 +1,15 @@
+.btn-red {
+  display: inline-block;
+  background: #d42029;
+  color: #fff;
+  padding: 11px 30px;
+  border: none;
+  font-family: 'Archivo', sans-serif;
+  font-size: 14px;
+  font-weight: 600;
+  cursor: pointer;
+}
+
+.btn-red:hover {
+  background: #b81c23;
+}
